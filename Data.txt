@@ -1,0 +1,51 @@
+
+[PERSONAL INFORMATION]
+
+Name: Bhavik
+Role: B.Tech Computer Science Engineering Student
+University: Galgotias University
+Degree: B.Tech
+Branch: Computer Science and Engineering
+Location: Greater Noida, Uttar Pradesh, India
+
+[PROFESSIONAL HEADLINE]
+
+Aspiring Software Engineer | AI Enthusiast |
+Cloud Computing Explorer | Technology Enthusiast
+
+[ABOUT ME]
+
+I am Bhavik, a Computer Science Engineering student
+at Galgotias University. I am passionate about
+technology, software development, artificial
+intelligence, cloud computing, and cybersecurity.
+
+I enjoy building innovative projects, exploring
+emerging technologies, solving real-world problems,
+and continuously expanding my technical knowledge.
+
+My ambition is to become a skilled software engineer
+and create impactful technology solutions.
+
+[FEATURED PROJECTS]
+
+1. JARVIS AI
+AI-powered desktop assistant.
+Technologies: Python, PySide6, Ollama, Vosk, SQLite.
+
+2. NEXMODE
+AI-driven, purpose-based digital platform.
+Technologies: Next.js, TypeScript, Tailwind CSS,
+Firebase.
+
+[CAREER GOAL]
+
+Become a professional software engineer and work
+with innovative technologies in AI, cloud computing,
+and software development.
+
+[CONTACT]
+
+Email: YOUR_EMAIL
+GitHub: YOUR_GITHUB
+LinkedIn: YOUR_LINKEDIN

@@ -1,0 +1,150 @@
+/* ==========================================================================
+   Responsive Breakpoints (Mobile < 640px, Tablet 640-1023px, Desktop 1024+)
+   ========================================================================== */
+
+@media (max-width: 1023px) {
+  .navbar__nav {
+    display: none;
+  }
+
+  .navbar__hamburger {
+    display: inline-grid;
+  }
+
+  .hero__content {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+    text-align: left;
+  }
+
+  .hero__portrait-wrap {
+    order: -1;
+    justify-items: start;
+  }
+
+  .hero__portrait-frame {
+    width: min(320px, 100%);
+  }
+
+  .hero__float-badge {
+    left: 12px;
+    bottom: 12px;
+  }
+
+  .stats-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-grid,
+  .contact-grid,
+  .exp-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .exp-tabs {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+
+  .exp-tab {
+    flex: 0 0 auto;
+    min-width: 190px;
+  }
+
+  .projects-grid,
+  .grid-auto-3,
+  .flip-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rings-grid,
+  .photo-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .carousel__viewport {
+    grid-auto-columns: calc(50% - var(--space-3));
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Timeline collapses to single left-aligned rail on tablet/mobile */
+  .timeline__track {
+    left: 18px;
+    transform: none;
+  }
+
+  .timeline__item {
+    grid-template-columns: 38px 1fr;
+    gap: var(--space-4);
+  }
+
+  .timeline__node {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .timeline__card--left,
+  .timeline__card--right {
+    grid-column: 2;
+    grid-row: 1;
+  }
+}
+
+@media (max-width: 639px) {
+  .container {
+    padding-inline: var(--space-4);
+  }
+
+  .section {
+    padding-block: var(--space-12);
+  }
+
+  .col-span-8,
+  .col-span-7,
+  .col-span-6,
+  .col-span-5,
+  .col-span-4,
+  .col-span-3 {
+    grid-column: span 12;
+  }
+
+  .projects-grid,
+  .grid-auto-3,
+  .grid-auto-2,
+  .flip-grid,
+  .rings-grid,
+  .stats-strip,
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .carousel__viewport {
+    grid-auto-columns: 100%;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+
+  .cursor-glow {
+    display: none !important;
+  }
+
+  .modal__dialog {
+    padding: var(--space-6);
+  }
+
+  .resume-pdf-embed {
+    height: 520px;
+  }
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1280px;
+  }
+}

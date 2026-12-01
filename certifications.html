@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certifications — Bhavik</title>
+  <meta name="description" content="Technical certifications and verified credentials earned by Bhavik." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/render.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main-content" class="page-main page-enter">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Credentials</span>
+        <h1 class="page-hero__title">Certifications &amp; <span class="text-gradient">Badges</span></h1>
+        <p class="page-hero__subtitle">Filter by issuer, drag or use arrows to browse, and flip any card to inspect credential IDs or open the lightbox.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="projects-toolbar">
+          <div class="tabs" id="cert-issuer-filters" role="tablist" aria-label="Filter certifications by issuer"></div>
+          <div class="flex gap-2">
+            <button type="button" class="icon-btn" id="cert-prev" aria-label="Previous certifications">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="cert-next" aria-label="Next certifications">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel">
+          <div class="carousel__viewport" id="cert-carousel-viewport"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="cert-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Certificate preview">
+    <div class="modal__backdrop"></div>
+    <div class="modal__dialog">
+      <button type="button" class="icon-btn modal__close" id="cert-modal-close" aria-label="Close certificate preview">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <h2 id="cert-modal-title" style="font-size:1.25rem"></h2>
+      <img id="cert-modal-img" class="mt-4" src="" alt="Certificate preview" style="width:100%;border-radius:12px;border:1px solid var(--border);" />
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Bhavik</title>
+  <meta name="description" content="Get in touch with Bhavik for internships, software projects, AI collaboration, or networking." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/contact.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main-content" class="page-main page-enter">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Let&rsquo;s Connect</span>
+        <h1 class="page-hero__title">Get in <span class="text-gradient">Touch</span></h1>
+        <p class="page-hero__subtitle">Reach out for software engineering opportunities, AI/cloud collaborations, or project feedback.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <article class="card reveal">
+          <h2 style="font-size:1.45rem">Send a Message</h2>
+          <p class="mt-2">Real-time validation is enabled; submissions use Formspree when configured or open your default mail client.</p>
+
+          <form class="mt-6" id="contact-form" novalidate>
+            <div class="honeypot-field" aria-hidden="true">
+              <label for="contact-website">Leave this blank</label>
+              <input id="contact-website" type="text" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-field">
+              <input class="form-field__input" id="contact-name" name="name" type="text" placeholder=" " required />
+              <label class="form-field__label" for="contact-name">Your Name</label>
+              <div class="form-field__error" aria-live="polite"></div>
+            </div>
+
+            <div class="form-field">
+              <input class="form-field__input" id="contact-email" name="email" type="email" placeholder=" " required />
+              <label class="form-field__label" for="contact-email">Email Address</label>
+              <div class="form-field__error" aria-live="polite"></div>
+            </div>
+
+            <div class="form-field">
+              <input class="form-field__input" id="contact-subject" name="subject" type="text" placeholder=" " required />
+              <label class="form-field__label" for="contact-subject">Subject</label>
+              <div class="form-field__error" aria-live="polite"></div>
+            </div>
+
+            <div class="form-field">
+              <textarea class="form-field__textarea" id="contact-message" name="message" placeholder=" " required></textarea>
+              <label class="form-field__label" for="contact-message">Your Message</label>
+              <div class="form-field__error" aria-live="polite"></div>
+            </div>
+
+            <button type="submit" class="btn btn--primary" id="contact-submit-btn">Send Message</button>
+            <div class="mt-4" id="contact-status" role="status" aria-live="polite"></div>
+          </form>
+        </article>
+
+        <div class="flex flex-wrap gap-6" style="flex-direction:column">
+          <article class="card reveal" style="--delay:90ms">
+            <span class="chip chip--secondary">Direct Email</span>
+            <p class="mt-4 mono" id="contact-email-display"></p>
+            <button type="button" class="btn btn--outline btn--sm mt-4" id="copy-email-btn">Copy Email Address</button>
+          </article>
+
+          <article class="card map-card reveal" style="--delay:160ms">
+            <div class="flex items-center gap-4">
+              <div class="map-pin" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <span class="chip chip--primary">Location</span>
+                <h3 class="mt-2" style="font-size:1.15rem" id="contact-location-display">Greater Noida, Uttar Pradesh, India</h3>
+                <p class="mt-1">Galgotias University Campus Region</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal" style="--delay:220ms">
+            <h3 style="font-size:1.15rem">Social Profiles</h3>
+            <p class="mt-2">Update your real GitHub and LinkedIn URLs inside <code>js/data.js</code>.</p>
+            <div class="flex flex-wrap gap-3 mt-4" id="contact-socials"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

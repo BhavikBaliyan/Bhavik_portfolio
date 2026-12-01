@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Bhavik</title>
+  <meta name="description" content="Explore Bhavik's software engineering and AI projects including JARVIS AI and NEXMODE." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/projects.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main-content" class="page-main page-enter">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Portfolio Gallery</span>
+        <h1 class="page-hero__title">Featured <span class="text-gradient">Projects</span></h1>
+        <p class="page-hero__subtitle">Filter by category or search by technology to explore JARVIS AI, NEXMODE, and more builds.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="projects-toolbar">
+          <div class="tabs" id="project-filters" role="tablist" aria-label="Filter projects by category"></div>
+          <div class="search-box">
+            <svg class="search-box__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <label class="sr-only" for="project-search">Search projects</label>
+            <input class="search-box__input" id="project-search" type="search" placeholder="Search projects or tech..." />
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+        <p class="card text-center mt-6" id="projects-empty" style="display:none">No projects matched your filter or search query.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project quick view">
+    <div class="modal__backdrop"></div>
+    <div class="modal__dialog">
+      <button type="button" class="icon-btn modal__close" id="project-modal-close" aria-label="Close quick view">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

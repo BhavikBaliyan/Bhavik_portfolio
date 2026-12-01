@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="nbg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="naccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#nbg)"/>
+  <rect x="88" y="68" width="624" height="364" rx="20" fill="#121a2e" stroke="#6366f1" stroke-opacity="0.4"/>
+  <circle cx="122" cy="96" r="6" fill="#ef4444"/>
+  <circle cx="142" cy="96" r="6" fill="#f59e0b"/>
+  <circle cx="162" cy="96" r="6" fill="#10b981"/>
+  <rect x="120" y="132" width="250" height="140" rx="14" fill="#1a2440" stroke="#22d3ee" stroke-opacity="0.35"/>
+  <rect x="394" y="132" width="286" height="62" rx="12" fill="#1a2440"/>
+  <rect x="394" y="210" width="286" height="62" rx="12" fill="#1a2440"/>
+  <rect x="120" y="294" width="560" height="104" rx="14" fill="url(#naccent)" fill-opacity="0.14" stroke="url(#naccent)"/>
+  <text x="400" y="344" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="28" fill="#e8ecf8">NEXMODE</text>
+  <text x="400" y="372" text-anchor="middle" font-family="monospace" font-size="13" fill="#22d3ee">Next.js • TypeScript • Tailwind CSS • Firebase</text>
+</svg>

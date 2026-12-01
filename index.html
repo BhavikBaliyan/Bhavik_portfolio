@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhavik — B.Tech CSE Student &amp; Software Engineer Portfolio</title>
+  <meta name="description" content="Portfolio of Bhavik, B.Tech Computer Science Engineering student at Galgotias University. Exploring Software Engineering, AI, Cloud Computing, and Cybersecurity." />
+  <meta property="og:title" content="Bhavik — Software Engineer &amp; AI Enthusiast" />
+  <meta property="og:description" content="Explore Bhavik's projects (JARVIS AI, NEXMODE), skills, education, and resume." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/animations.js"></script>
+  <script defer src="js/particles.js"></script>
+  <script defer src="js/render.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main-content" class="page-main page-enter">
+    <section class="hero" aria-label="Introduction">
+      <canvas class="hero__canvas" id="hero-particles" aria-hidden="true"></canvas>
+      <div class="hero__orb hero__orb--primary hero-glow-orb" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--secondary hero-glow-orb" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div>
+          <span class="eyebrow reveal is-visible">B.Tech CSE &middot; Galgotias University</span>
+          <h1 class="hero__title reveal is-visible" style="--delay:80ms">
+            Hi, I&rsquo;m <span class="text-gradient">Bhavik</span>
+          </h1>
+          <div class="hero__typing-wrap reveal is-visible" style="--delay:160ms" aria-live="polite">
+            <span id="typing-roles">Aspiring Software Engineer</span><span class="typing-caret" aria-hidden="true"></span>
+          </div>
+          <p class="hero__desc reveal is-visible" style="--delay:240ms">
+            Computer Science Engineering student in Greater Noida, Uttar Pradesh, passionate about software development, artificial intelligence, cloud computing, and cybersecurity.
+          </p>
+          <div class="hero__cta reveal is-visible" style="--delay:320ms">
+            <a class="btn btn--primary magnetic" href="projects.html">Explore Projects</a>
+            <a class="btn btn--outline magnetic" href="contact.html">Get in Touch</a>
+            <a class="btn btn--ghost magnetic" href="resume.html">View Resume</a>
+          </div>
+          <div class="hero__meta reveal is-visible" style="--delay:400ms">
+            <span class="hero__meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Greater Noida, UP, India
+            </span>
+            <span class="hero__meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              Galgotias University
+            </span>
+          </div>
+        </div>
+
+        <div class="hero__portrait-wrap" id="hero-portrait-parallax">
+          <div class="hero__portrait-frame animate-float">
+            <img class="hero__portrait-img" src="assets/images/bhavik-hero.jpg" alt="Portrait of Bhavik" />
+          </div>
+          <div class="hero__float-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <div>
+              <strong style="display:block;font-size:0.85rem">Open to Internships</strong>
+              <span class="mono" style="font-size:0.75rem;color:var(--text-muted)">AI &amp; Software Dev</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-indicator" href="#stats-section" aria-label="Scroll to statistics">
+        <span class="scroll-indicator__mouse"><span class="scroll-indicator__wheel"></span></span>
+        <span>SCROLL</span>
+      </a>
+    </section>
+
+    <section class="section section--tight" id="stats-section" aria-label="Quick Statistics">
+      <div class="container">
+        <div class="stats-strip" id="home-stats"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Featured Projects Preview">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Featured Work</span>
+            <h2 class="mt-2">Selected Builds</h2>
+            <p class="section-header__desc">Hands-on projects combining local AI inference, desktop engineering, and modern full-stack web architecture.</p>
+          </div>
+          <a class="btn btn--outline" href="projects.html">View All Projects &rarr;</a>
+        </div>
+        <div class="projects-grid" id="home-featured-projects"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Core Technologies Preview">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Tech Stack</span>
+            <h2 class="mt-2">Tools &amp; Technologies</h2>
+            <p class="section-header__desc">Technologies I work with across AI systems, desktop applications, full-stack web apps, and cloud exploration.</p>
+          </div>
+          <a class="btn btn--outline" href="skills.html">Full Skills Breakdown &rarr;</a>
+        </div>
+        <div class="tech-grid" id="home-skills-preview"></div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-label="Call to Action">
+      <div class="container">
+        <div class="card card--interactive reveal" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem">
+          <div>
+            <span class="eyebrow">Career Goal</span>
+            <h2 class="mt-2" style="font-size:1.65rem">Let&rsquo;s build impactful technology solutions together.</h2>
+            <p class="mt-2">Open to software engineering internships, AI collaborations, and cloud-focused projects.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a class="btn btn--primary" href="contact.html">Contact Me</a>
+            <a class="btn btn--outline" href="about.html">Read My Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>

@@ -1,0 +1,296 @@
+/* ==========================================================================
+   Animations & Keyframes (GPU-friendly transform & opacity + reduced motion)
+   ========================================================================== */
+
+/* Page Load Fade-in */
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-enter {
+  animation: pageFadeIn var(--dur-med) var(--ease-out) both;
+}
+
+/* Scroll Reveal Classes */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity var(--dur-med) var(--ease-out), transform var(--dur-med) var(--ease-out);
+  transition-delay: var(--delay, 0ms);
+}
+
+.reveal.reveal--left {
+  transform: translateX(-32px);
+}
+
+.reveal.reveal--right {
+  transform: translateX(32px);
+}
+
+.reveal.reveal--scale {
+  transform: scale(0.92);
+}
+
+.reveal.reveal--bounce {
+  transform: scale(0.84) translateY(18px);
+  transition-timing-function: var(--ease-spring);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Clip-path image wipe for About page */
+.reveal-clip {
+  clip-path: inset(0 0 100% 0 round 16px);
+  opacity: 0;
+  transform: scale(1.04);
+  transition: clip-path 850ms var(--ease-out), opacity 600ms var(--ease-out), transform 850ms var(--ease-out);
+}
+
+.reveal-clip.is-visible {
+  clip-path: inset(0 0 0 0 round 16px);
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Hero Floating Portrait */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+/* Typing Cursor Blink */
+@keyframes blinkCaret {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.typing-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  margin-left: 4px;
+  vertical-align: text-bottom;
+  background: var(--secondary);
+  animation: blinkCaret 0.9s step-end infinite;
+}
+
+/* Scroll Down Mouse Indicator */
+@keyframes scrollWheel {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  25% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+.scroll-indicator__wheel {
+  animation: scrollWheel 1.8s var(--ease-out) infinite;
+}
+
+/* Gradient Mesh Subtle Drift */
+@keyframes meshFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, -14px, 0) scale(1.06);
+  }
+}
+
+.hero-glow-orb {
+  animation: meshFloat 10s ease-in-out infinite;
+}
+
+/* Pulsing Node Markers (Education / Experience timelines) */
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.85);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.85);
+    opacity: 0;
+  }
+}
+
+.timeline-node__pulse {
+  animation: pulseRing 2.4s var(--ease-out) infinite;
+}
+
+/* Spring Chip Pop-in (Experience page) */
+@keyframes chipPop {
+  from {
+    opacity: 0;
+    transform: scale(0.75) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.chip-pop {
+  animation: chipPop 450ms var(--ease-spring) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+/* Achievement Card Shine Sweep */
+.shine-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.shine-card::after {
+  content: '';
+  position: absolute;
+  inset: -40% auto -40% -75%;
+  width: 55%;
+  background: linear-gradient(105deg, transparent, rgba(255, 255, 255, 0.14), transparent);
+  transform: translateX(-120%) skewX(-20deg);
+  transition: transform 700ms var(--ease-out);
+  pointer-events: none;
+}
+
+.shine-card:hover::after {
+  transform: translateX(340%) skewX(-20deg);
+}
+
+/* Gentle Hover Wobble for Floating Tech Icons (Skills page) */
+@keyframes iconWobble {
+  0%, 100% { transform: rotate(0deg) translateY(0); }
+  25% { transform: rotate(-6deg) translateY(-3px); }
+  75% { transform: rotate(6deg) translateY(-3px); }
+}
+
+.tech-pill:hover .tech-pill__icon {
+  animation: iconWobble 500ms var(--ease-spring);
+}
+
+/* Social Icon Bounce (Contact page) */
+.social-bounce {
+  transition: transform var(--dur-fast) var(--ease-spring), border-color var(--dur-fast), background-color var(--dur-fast);
+}
+
+.social-bounce:hover {
+  transform: translateY(-5px) scale(1.06);
+}
+
+/* Form Error Shake */
+@keyframes formShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-7px); }
+  40% { transform: translateX(7px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+
+.is-shaking {
+  animation: formShake 420ms var(--ease-out);
+}
+
+/* SVG Stroke Draw (Contact checkmark / 404) */
+@keyframes strokeDraw {
+  from {
+    stroke-dashoffset: 60;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.checkmark-draw {
+  stroke-dasharray: 60;
+  stroke-dashoffset: 60;
+  animation: strokeDraw 550ms var(--ease-out) forwards;
+}
+
+/* 404 Glitch Text */
+@keyframes glitchShiftA {
+  0%, 88%, 100% { transform: translate(0, 0); opacity: 0.7; }
+  90% { transform: translate(-3px, 1px); opacity: 0.9; }
+  93% { transform: translate(3px, -2px); opacity: 0.85; }
+  96% { transform: translate(-2px, 2px); opacity: 0.9; }
+}
+
+@keyframes glitchShiftB {
+  0%, 86%, 100% { transform: translate(0, 0); opacity: 0.7; }
+  89% { transform: translate(3px, -1px); opacity: 0.9; }
+  92% { transform: translate(-3px, 2px); opacity: 0.85; }
+  95% { transform: translate(2px, -2px); opacity: 0.9; }
+}
+
+.glitch-text {
+  position: relative;
+  display: inline-block;
+}
+
+.glitch-text::before,
+.glitch-text::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.glitch-text::before {
+  color: var(--secondary);
+  z-index: -1;
+  animation: glitchShiftA 3.5s infinite;
+}
+
+.glitch-text::after {
+  color: var(--primary);
+  z-index: -2;
+  animation: glitchShiftB 3.5s infinite;
+}
+
+/* Reduced Motion Accessibility Fallback */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal,
+  .reveal-clip {
+    opacity: 1 !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+}

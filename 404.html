@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found | Bhavik</title>
+  <meta name="description" content="The requested page could not be found." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script defer src="js/data.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main id="main-content" class="page-main page-enter">
+    <section class="not-found">
+      <div class="container">
+        <div class="not-found__code text-gradient glitch-text" data-text="404">404</div>
+        <h1 class="mt-4" style="font-size:2rem">Route Not Found</h1>
+        <p class="mt-3" style="max-width:48ch;margin-inline:auto">The page you are looking for does not exist or has moved. Return to the portfolio home page.</p>
+        <div class="flex flex-wrap gap-3 mt-6" style="justify-content:center">
+          <a class="btn btn--primary" href="index.html">Go Home</a>
+          <a class="btn btn--outline" href="projects.html">Browse Projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+</body>
+</html>
